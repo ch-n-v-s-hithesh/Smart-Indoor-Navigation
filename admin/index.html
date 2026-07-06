@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | ACEE Campus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .floor-row {
+            background: rgba(255,255,255,0.05);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .floor-row-title {
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            color: white;
+        }
+        .floor-row-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Login View -->
+    <div id="loginView" class="view-active glass-container center-view">
+        <div class="login-card">
+            <h2>Admin Login</h2>
+            <p>Enter credentials to configure Campus Navigation.</p>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn primary-btn" id="loginBtn">Sign In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard View -->
+    <div id="dashboardView" class="hidden dashboard-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar glass-panel">
+            <div class="brand">
+                <h2>ACEE Admin</h2>
+                <span class="badge">Live</span>
+            </div>
+            <nav>
+                <button class="nav-btn active" data-target="roomsPanel">Room Suffixes</button>
+                <button class="nav-btn" data-target="floorsPanel">Floor Config</button>
+                <button class="nav-btn" data-target="posterPanel">Event Poster</button>
+                <button class="nav-btn" data-target="credsPanel">Admin Settings</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn danger-btn-outline">Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Room Suffixes Panel -->
+            <section id="roomsPanel" class="panel active glass-panel">
+                <div class="panel-header">
+                    <h2>Room Identifiers</h2>
+                    <p>Configure the suffix numbers applied dynamically to blocks and branches.</p>
+                </div>
+                <div class="panel-body">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Lab Suffix Start</label>
+                            <input type="text" id="labSuffixStart" placeholder="e.g. 5">
+                        </div>
+                        <div class="form-group">
+                            <label>Lab Suffix End</label>
+                            <input type="text" id="labSuffixEnd" placeholder="e.g. 6">
+                        </div>
+                        <div class="form-group">
+                            <label>Staff Suffix Start</label>
+                            <input type="text" id="staffSuffixStart" placeholder="e.g. 7">
+                        </div>
+                        <div class="form-group">
+                            <label>Staff Suffix End</label>
+                            <input type="text" id="staffSuffixEnd" placeholder="e.g. 8">
+                        </div>
+                    </div>
+                    <button class="btn primary-btn save-config-btn mt-4">Save Configuration</button>
+                </div>
+            </section>
+
+            <!-- Floor Configuration Panel -->
+            <section id="floorsPanel" class="panel hidden glass-panel">
+                <div class="panel-header">
+                    <h2>Floor Mapping</h2>
+                    <p>Map specific academic departments to their floors and prefixes.</p>
+                </div>
+                <div class="panel-body" id="floorContainer">
+                    <!-- Dynamic floor inputs rendered via JS -->
+                </div>
+                <div class="panel-footer mt-4" style="display: flex; gap: 1rem;">
+                     <button class="btn primary-btn save-config-btn flex-1">Save Configuration</button>
+                     <button id="addDeptBtn" class="btn secondary-btn flex-1">Add New Department</button>
+                </div>
+            </section>
+
+            <!-- Event Poster Panel -->
+            <section id="posterPanel" class="panel hidden glass-panel">
+                <div class="panel-header">
+                    <h2>Event Announcement</h2>
+                    <p>Broadcast hackathons, festivals, or important notices globally on the campus map homepage.</p>
+                </div>
+                <div class="panel-body flex-row gap-4">
+                    <div class="flex-1 form-vertical">
+                        <div class="form-group switch-group">
+                            <label>Module Active</label>
+                            <label class="switch">
+                                <input type="checkbox" id="eventActive">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>Event Title</label>
+                            <input type="text" id="eventTitle" placeholder="Welcome to ACEE Tech Fest!">
+                        </div>
+                        <div class="form-group">
+                            <label>Event Description</label>
+                            <textarea id="eventDesc" rows="3" placeholder="Join us at the Main Ground..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Poster Image (URL or Upload File)</label>
+                            <div style="display: flex; gap: 0.5rem; align-items: center;">
+                                <input type="text" id="eventImg" placeholder="https://example.com/poster.jpg" style="flex: 1;">
+                                <input type="file" id="eventImgFile" accept="image/*" style="width: 110px; font-size: 0.8rem;">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Auto-Delete Poster On (Optional)</label>
+                            <input type="datetime-local" id="eventExpiry">
+                        </div>
+                        <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                            <button class="btn primary-btn save-config-btn flex-1">Save Configuration</button>
+                            <button id="deletePosterBtn" class="btn danger-btn-outline flex-1">Delete Poster</button>
+                        </div>
+                    </div>
+
+                    <!-- Live Preview -->
+                    <div class="poster-preview glass-card flex-1">
+                        <h3>Live Preview</h3>
+                        <div id="previewCard" class="preview-box">
+                            <h4 id="prevTitle" style="color:var(--primary); margin-bottom: 5px;"></h4>
+                            <p id="prevDesc" style="font-size: 0.9rem; color:#ccc; margin-bottom: 15px;"></p>
+                            <img id="prevImg" src="" style="max-width: 100%; border-radius: 6px;" onerror="this.src='https://via.placeholder.com/400x200?text=Invalid+Image+URL'">
+                            <div id="prevInactive" class="hidden inactive-overlay">Module Hidden</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Change Credentials Panel -->
+            <section id="credsPanel" class="panel hidden glass-panel">
+                <div class="panel-header">
+                    <h2>Admin Settings</h2>
+                    <p>Change the master username and password for this dashboard.</p>
+                </div>
+                <div class="panel-body">
+                    <form id="credsForm" class="max-w-md">
+                        <div class="form-group">
+                            <label>New Username</label>
+                            <input type="text" id="newUsername" required>
+                        </div>
+                        <div class="form-group">
+                            <label>New Password</label>
+                            <input type="password" id="newPassword" required>
+                        </div>
+                        <button type="submit" class="btn warning-btn mt-4">Update Credentials</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

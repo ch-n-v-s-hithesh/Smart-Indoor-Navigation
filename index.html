@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACEE College | Empowering the Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">ACE<span class="highlight">E</span></span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Open Menu">
+                <svg viewBox="0 0 24 24" width="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="frontend/index.html" class="nav-link target-app">🪧 Indoor Navigation</a>
+                <a href="admin/index.html" class="nav-link admin-btn">Admin Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Carousel Section -->
+    <section id="home" class="hero-section">
+        <div class="carousel" id="carousel">
+            <!-- Slides -->
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="College Campus">
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Students Studying">
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Tech Lab">
+            </div>
+
+            <!-- Overlay Content -->
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Welcome to ACEE College</h1>
+                    <p>Fostering innovation, excellence, and global leaders through state-of-the-art education and research.</p>
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary">Explore Programs</a>
+                        <a href="frontend/index.html" class="btn btn-secondary">Find Your Classroom</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Previous Slide">❮</button>
+            <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next Slide">❯</button>
+            
+            <div class="carousel-dots" id="carouselDots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Our Academic Programs</h2>
+                <p>Discover courses designed to equip you with real-world skills and advanced knowledge.</p>
+            </div>
+            <div class="grid cards-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Computer Science" class="card-img">
+                    <div class="card-content">
+                        <h3>Computer Science Engineering</h3>
+                        <p>Master algorithms, artificial intelligence, and software engineering principles.</p>
+                        <a href="#" class="card-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Electronics" class="card-img">
+                    <div class="card-content">
+                        <h3>Electronics & Communication</h3>
+                        <p>Dive deep into VLSI, IoT systems, and modern signal processing networks.</p>
+                        <a href="#" class="card-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Civil Engineering" class="card-img">
+                    <div class="card-content">
+                        <h3>Civil Engineering</h3>
+                        <p>Architect and construct the robust infrastructure of tomorrow's smart cities.</p>
+                        <a href="#" class="card-link">Learn More ➔</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Campus Facilities & Features</h2>
+                <p>ACEE offers a world-class environment tailored for both academic and personal growth.</p>
+            </div>
+            <div class="grid features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Advanced Laboratories</h3>
+                    <p>High-tech research centers equipped with the latest modern apparatus and computers.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">📚</div>
+                    <h3>Central Library</h3>
+                    <p>A massive repository of millions of books, journals, and digital research archives.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🏅</div>
+                    <h3>Sports Complex</h3>
+                    <p>Olympic-grade tracks, indoor courts, and expansive fields for all major sports.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Smart Navigation</h3>
+                    <p>Never get lost. We offer our own dynamic step-by-step campus routing assistant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-text">ACE<span class="highlight">E</span></span>
+                <p>Building the leaders of tomorrow through innovation, discipline, and excellence.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="frontend/index.html">Campus Navigation</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>📍 ACEE Campus, Andhra Pradesh</p>
+                <p>📞 +91 12345 67890</p>
+                <p>✉️ admissions@acee.edu.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ACEE Engineering College. All rights reserved.</p>
+            <p><a href="admin/index.html" style="color:#aaa; text-decoration:none;">Admin Portal</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

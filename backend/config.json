@@ -1,0 +1,41 @@
+{
+  "credentials": {
+    "adminUser": "hithesh",
+    "adminPass": 1234
+  },
+  "hodSuffix": "1",
+  "studentSuffixStart": "2",
+  "studentSuffixEnd": "4",
+  "labSuffixStart": "5",
+  "labSuffixEnd": "6",
+  "staffSuffixStart": "7",
+  "staffSuffixEnd": "8",
+  "floors": {
+    "ECE": {
+      "floorName": "1st",
+      "prefix": "10"
+    },
+    "CSE": {
+      "floorName": "2nd",
+      "prefix": "20"
+    },
+    "CIVIL": {
+      "floorName": "3rd",
+      "prefix": "30"
+    },
+    "EEE": {
+      "floorName": "Ground",
+      "prefix": "00"
+    },
+    "AIML": {
+      "floorName": "4th",
+      "prefix": "40"
+    }
+  },
+  "event": {
+    "active": false,
+    "title": "Welcome to ACEE Tech Fest!",
+    "imageUrl": "https://via.placeholder.com/800x400?text=Tech+Fest+Poster",
+    "description": "Join us at the Main Ground for the annual Tech Hackathon and Cultural Fest!"
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Room 302",
+    "department": "CSE Lab",
+    "block": "A",
+    "floor": "3",
+    "type": "room",
+    "map": "blockA_floor3.png",
+    "steps": [
+      "From the Main Gate, face the main road and walk straight for 80 meters following the blue directional signs.",
+      "Continue straight until you see the central water fountain, then keep the fountain on your right.",
+      "At the next fork, take the left path toward Block A buildings.",
+      "Arrive at Block A entrance and pass through the sliding glass door.",
+      "Take the stairwell on your right up to the 3rd floor.",
+      "On the 3rd floor corridor, walk 20 meters and Room 302 is second door on left (CSE Lab)."
+    ],
+    "steps_te": [
+      "ప్రధాన గేటు ముందునుండి, బ్లూ ట్వాడు సూచనలు పాటిస్తూ 80 మీటర్లు నేరుగా నడవండి.",
+      "మధ్యవంతి నీటిపుబ్బను చూసే వరకూ కొనసాగించండి, ఆపై అవసరమైతే మీ కుడి వైపున ఉంచండి.",
+      "తర్వాత ఫర్క్ వద్ద, బ్లాక్ A వైపు ఎడమ దారిని తీసుకోండి.",
+      "బ్లాక్ A ప్రవేశద్వారం వద్ద చేరి స్లయిడింగ్ గ్లాస్ ద్వారం ద్వారా నుంచి వెళ్లండి.",
+      "మీ కుడి వైపున ఉన్న మెట్టు పైకి ఎక్కండి మూడవ అంతస్తుకు.",
+      "మూడవ అంతస్తు కారిడార్ లో 20 మీటర్లు నడిచి, గది 302 ఎడమవైపున రెండవ ద్వారం."
+    ],
+    "steps_hi": [
+      "मुख्य द्वार से, मुख्य सड़क की ओर मुंह करें और नीले दिशात्मक संकेतों का पालन करते हुए 80 मीटर सीधे चलें।",
+      "केंद्रीय पानी के फव्वारे को देखने तक सीधे चलते रहें, फिर फव्वारे को अपने दाईं ओर रखें।",
+      "अगले मोड़ पर, ब्लॉक A इमारतों की ओर बायां रास्ता लें।",
+      "ब्लॉक A प्रवेश द्वार पर पहुंचें और स्लाइडिंग ग्लास दरवाजे से गुजरें।",
+      "अपने दाईं ओर की सीढ़ियों से तीसरी मंजिल तक जाएं।",
+      "तीसरी मंजिल के कॉरिडोर पर, 20 मीटर चलें और कमरा 302 बाईं ओर दूसरा दरवाजा है (CSE लैब)।"
+    ],
+    "label": {
+      "en": "Room 302",
+      "te": "గది 302",
+      "hi": "कमरा 302"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Canteen",
+    "department": "Food Services",
+    "block": "Near Playground",
+    "floor": "Ground",
+    "type": "facility",
+    "crowd": "High at lunch time",
+    "map": "campus_ground.png",
+    "steps": [
+      "From the Main Gate, walk straight and take the first left at the gate's security post.",
+      "Continue walking with the football field on your right for about 70 meters.",
+      "You will see a signboard 'Canteen' pointing right; follow that arrow.",
+      "Turn right and cross the pedestrian walkway toward the food court area.",
+      "Canteen entrance is directly ahead, next to the drinks kiosk."
+    ],
+    "steps_te": [
+      "ప్రధాన గేటు వద్ద నుండి నేరుగా నడవండి, గేటు భద్రతా పోస్టు వద్ద ఎడమకు తిరగండి.",
+      "క్రీడా మైదానం మీ కుడి వైపున ఉంది, దానితో పాటు 70 మీటర్ల వరకు కొనసాగండి.",
+      "\"క్యాంటీన్\" అనే బోర్డు చూశారు, ఆ ఎడమ బాట కొనండి.",
+      "నడవటానికి సుల్ ని దాటండి, ఆహారCourt ప్రాంతం వైపు నడవండి.",
+      "డ్రింక్స్ కియోస్క్ పక్కన ఉంటూ క్యాంటీన్ ప్రవేశద్వారం ముందే ఉంటుంది."
+    ],
+    "steps_hi": [
+      "मुख्य द्वार से, सीधे चलें और गेट के सुरक्षा पोस्ट पर पहला बायां मुड़ें।",
+      "अपने दाईं ओर फुटबॉल के मैदान के साथ लगभग 70 मीटर तक चलते रहें।",
+      "आप दाईं ओर इशारा करते हुए एक साइनबोर्ड 'कैंटीन' देखेंगे; उस तीर का पालन करें।",
+      "दाएं मुड़ें और फूड कोर्ट क्षेत्र की ओर पैदल मार्ग पार करें।",
+      "कैंटीन का प्रवेश द्वार सीधे आगे है, पेय कियोस्क के बगल में।"
+    ],
+    "label": {
+      "en": "Canteen",
+      "te": "క్యాంటీన్",
+      "hi": "कैंटीन"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Library",
+    "department": "Library",
+    "block": "B",
+    "floor": "2",
+    "type": "facility",
+    "map": "blockB_floor2.png",
+    "steps": [
+      "From Main Gate follow the library directional sign posts, keeping the admin block on your right.",
+      "Walk through the service road and cross the small garden area toward Block B.",
+      "Enter Block B main door and take the elevator or stairs to the 2nd floor.",
+      "At the 2nd floor landing, turn right and walk 15 meters to the library entrance on your left.",
+      "Library reception is directly ahead; ask staff if you need special study room 2-5."
+    ],
+    "steps_te": [
+      "ప్రధాన గేటు నుండి గ్రంథాలయ సూచన బోర్డులను అనుసరించండి, అడ్మిన్ బ్లాక్ మీ కుడి వైపున ఉంచండి.",
+      "సర్వీస్ రోడ్ గుండా ప్రదేశం పార్క్ నుంచి దాటి బ్లాక్ B వైపు నడవండి.",
+      "బ్లాక్ B ప్రధాన ద్వారం ద్వారా ప్రవేశించి ఎలివేటర్ లేదా మెట్లు తీసుకొని రెండవ అంతస్తుకు ఎక్కండి.",
+      "రెండవ అంతస్తు ల్యాండింగ్ వద్ద కుడివైపుకు మలుపు, 15 మీటర్లు నడవండి.",
+      "గ్రంథాలయ ప్రవేశద్వారం ఎడమవైపున గమె, రిసెప్షన్ నేరుగా ముందుంటుంది."
+    ],
+    "steps_hi": [
+      "मुख्य द्वार से पुस्तकालय के दिशात्मक साइन पोस्ट का पालन करें, एडमिन ब्लॉक को अपने दाईं ओर रखें।",
+      "सर्विस रोड से गुजरें और ब्लॉक B की ओर छोटे बगीचे के क्षेत्र को पार करें।",
+      "ब्लॉक B के मुख्य दरवाजे में प्रवेश करें और दूसरी मंजिल तक जाने के लिए लिफ्ट या सीढ़ियों का उपयोग करें।",
+      "दूसरी मंजिल के लैंडिंग पर, दाएं मुड़ें और अपने बाईं ओर पुस्तकालय के प्रवेश द्वार तक 15 मीटर चलें।",
+      "पुस्तकालय का स्वागत कक्ष सीधे आगे है; यदि आपको विशेष अध्ययन कक्ष 2-5 की आवश्यकता है तो कर्मचारियों से पूछें।"
+    ],
+    "label": {
+      "en": "Library",
+      "te": "గ్రంథాలయం",
+      "hi": "पुस्तकालय"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Computer Science Department",
+    "department": "CSE Dept",
+    "block": "A",
+    "floor": "1",
+    "type": "department",
+    "map": "blockA_floor1.png",
+    "steps": [
+      "Enter Main Gate and walk along the main corridor toward the academic wings.",
+      "Continue straight for 65 meters, passing the reception desk on your left and auditorium on your right.",
+      "When you see the sign for Block A, turn right and enter the building through the glass doors.",
+      "Take the stairs immediately on the left up to the 1st floor (one flight).",
+      "At the 1st-floor landing, turn left and walk to the 3rd door on your right (CSE Department office)."
+    ],
+    "steps_te": [
+      "ప్రధాన గేటు నుంచి ప్రవేశించి మెయిన్ కారిడార్ వైపు నడవండి, అకాడెమిక్ వింగ్స్ గానీ చూసి పోవండి.",
+      "65 మీటర్లు నడవండి, రిసెప్షన్ డెస్క్ మీ ఎడమవైపున, ఆడిటోరియం మీ కుడివైపున ఉంటాయి.",
+      "బ్లాక్ A సూచన చూసి కుడివైపుకు తిరిగి గాజు ద్వారం ద్వారా ప్రవేశించండి.",
+      "మొదటి ఫ్లైట్ మెట్లు ఎడమవైపున తీసుకుని ఒక్కసారి 1వ అంతస్తుకు ఎక్కండి.",
+      "1వ అంతస్థు ల్యాండింగ్‌లో ఎడమవైపుకు తిరిగి 3వ ద్వారం మీ కుడివైపున CSE శాఖ కార్యాలయం."
+    ],
+    "steps_hi": [
+      "मुख्य द्वार में प्रवेश करें और मुख्य गलियारे के साथ अकादमिक विंग की ओर चलें।",
+      "65 मीटर सीधे चलें, अपने बाईं ओर रिसेप्शन डेस्क और दाईं ओर ऑडिटोरियम को पार करें।",
+      "जब आप ब्लॉक A का साइन देखें, तो दाएं मुड़ें और कांच के दरवाजों से इमारत में प्रवेश करें।",
+      "पहली मंजिल (एक उड़ान) तक जाने के लिए तुरंत बाईं ओर की सीढ़ियां लें।",
+      "पहली मंजिल के लैंडिंग पर, बाएं मुड़ें और अपने दाईं ओर तीसरे दरवाजे (CSE विभाग कार्यालय) तक चलें।"
+    ],
+    "label": {
+      "en": "CSE Dept",
+      "te": "సి.ఎస్.ఇ శాఖ",
+      "hi": "CSE विभाग"
+    }
+  }
+]

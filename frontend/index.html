@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACEE Smart Indoor Navigation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <h1 data-i18n="app_title">Smart Indoor Navigation</h1>
+      <p data-i18n="app_desc">Find rooms, departments and facilities at ACEE.</p>
+    </header>
+
+    <div id="eventPosterContainer" class="hidden" style="margin: 0 auto 2rem auto; text-align: center; max-width: 800px; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+       <h2 id="eventPosterTitle" style="color: var(--primary); margin-bottom: 10px; font-weight: bold;"></h2>
+       <p id="eventPosterDesc" style="margin-bottom: 15px; color: #555;"></p>
+       <img id="eventPosterImg" src="" alt="Event Poster" style="max-width: 100%; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+    </div>
+
+    <section class="search-panel">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Destination (e.g. 302, canteen, branch)"
+          data-i18n-placeholder="search_placeholder" aria-label="Destination" />
+        <button id="searchBtn" type="button" data-i18n="search_btn">Search</button>
+      </div>
+      <div class="language-row">
+        <label for="langSelect" data-i18n="lang_label">Direction language:</label>
+        <select id="langSelect">
+          <option value="en-IN" selected>English (India)</option>
+          <option value="te-IN">Telugu</option>
+          <option value="hi-IN">Hindi</option>
+        </select>
+        <label class="voice-toggle"><input id="voiceToggle" type="checkbox" /> <span data-i18n="voice_label">Enable
+            voice navigation</span></label>
+        <button id="speakBtn" type="button" data-i18n="speak_btn">Speak Directions</button>
+      </div>
+      <div id="searchHelp" class="helper-text" data-i18n="search_help">Try: Room 302, Canteen, Lab.</div>
+      <div id="neutralMessage" class="neutral hidden"></div>
+    </section>
+
+    <section id="quickSection" class="card-list">
+      <h2 data-i18n="quick_access">Quick Access</h2>
+      <div id="quickList" class="grid"></div>
+    </section>
+
+    <section id="resultsSection" class="card-list hidden">
+      <h2 data-i18n="search_results">Search Results</h2>
+      <div id="results" class="grid"></div>
+      <div id="noResult" class="message hidden" data-i18n="no_results">No matches found. Try another query.</div>
+    </section>
+
+    <section id="detailsSection" class="details-panel hidden">
+      <button id="backBtn" class="back-btn" data-i18n="back_btn">← Back to Results</button>
+      <h2 id="detailsName"></h2>
+      <div id="detailsMeta" class="meta"></div>
+      <div id="mapWrapper" class="map-wrapper">
+        <img id="mapImage" src="" alt="Map blueprint" />
+
+      </div>
+      <div id="stepsContainer">
+        <h3 data-i18n="directions">Directions</h3>
+        <ol id="stepsList"></ol>
+      </div>
+      <div id="multiWarning" class="warning hidden"></div>
+    </section>
+
+    <div id="loading" class="loader hidden"></div>
+    <div id="error" class="error hidden"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p data-i18n-html="footer_support">🔵 ACEE B.TECH COLLEGE | For support call: <strong>+91 1234567890</strong>
+      </p>
+      <p data-i18n-html="footer_address">📍 ACEE, Andhra Pradesh | Email: B.TECH@ACEE.IN</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
